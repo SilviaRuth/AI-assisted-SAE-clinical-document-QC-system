@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+python-multipart
+pydantic
+PyMuPDF
+pdfplumber
+pdf2image
+easyocr
+openpyxl
+python-dotenv
+pytest

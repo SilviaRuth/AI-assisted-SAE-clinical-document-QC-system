@@ -1,0 +1,3 @@
+Extract SAE report fields from the provided text. Return strict JSON only.
+Do not infer missing values. Every field must include value, evidence_text,
+source_page, confidence, and needs_review.

@@ -1,0 +1,2 @@
+Extract medical record fields from the provided hospital record text. Return strict JSON only.
+Do not infer missing values. Preserve original evidence snippets.

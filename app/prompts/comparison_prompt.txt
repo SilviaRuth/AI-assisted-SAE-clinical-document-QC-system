@@ -1,0 +1,3 @@
+Compare extracted SAE report fields and medical record fields. Return strict JSON only.
+Do not make medical judgments. Only identify consistency, missing information,
+conflicts, or items needing review.
